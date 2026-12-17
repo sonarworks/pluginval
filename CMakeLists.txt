@@ -4,8 +4,8 @@ file(STRINGS VERSION CURRENT_VERSION LIMIT_COUNT 1)
 project(pluginval VERSION ${CURRENT_VERSION})
 
 if (APPLE)
-    # Target OS versions down to 10.11
-    set (CMAKE_OSX_DEPLOYMENT_TARGET "10.11" CACHE INTERNAL "")
+    # Target OS versions down to 12.00
+    set (CMAKE_OSX_DEPLOYMENT_TARGET "12.00" CACHE INTERNAL "")
 
     # Uncomment to produce a universal binary
     # set(CMAKE_OSX_ARCHITECTURES arm64 x86_64)
